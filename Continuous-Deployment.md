@@ -39,12 +39,12 @@ Risks:
 
 * If we decide to move away from RPM's, communication to the community needs to be very clear
 
-# Documentation Considerations
+## Documentation Considerations
 
 * Updates to fedoraprject.org
 * Updates to read-the-docs.io
 * Upates to ansible playbook
 
-# Detailed Requirements
+## Detailed Requirements
 
 This [project table](https://github.com/fedora-infra/bodhi/projects/8) represents the detailed requirements which are in scope.
