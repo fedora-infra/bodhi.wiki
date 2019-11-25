@@ -5,7 +5,6 @@
 * Staging instance will automatically track a designated branch in the Github repo.
 * sysadmin must be able to get a box rebuilt in a stable, reproducible manner
 * Rel-eng needs to be able to trigger composes
-* Predictable, reusable approaches that focus on automation rather than human intervention
 * Improved current staging instance checks or create a new process that will not render staging unusable with more frequent builds or deploys
 * Automated integration testing in koji staging instance
 
