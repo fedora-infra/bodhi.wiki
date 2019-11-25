@@ -17,7 +17,7 @@
 * automatically build the containers from Git
 * automatically update staging environment with the latest containers in VM & OpenShift
 
-## Phase Two - Deliverable by TBD (to be determined)
+### Phase Two - Deliverable by TBD (to be determined)
 
 * Use this automation then in production and release branching
 * Create a staging environment that does not rely solely on RPM's
