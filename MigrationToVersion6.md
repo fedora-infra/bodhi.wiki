@@ -1,9 +1,9 @@
 # Migration plan for 5.7.5 to 6.0.0
 
-1. Ask for a new release of [fedpkg](https://pagure.io/fedpkg) [#480](https://pagure.io/fedpkg/issue/480)
+1. ~Ask for a new release of [fedpkg](https://pagure.io/fedpkg) [#480](https://pagure.io/fedpkg/issue/480)~
 1. Merge the pending dependency PRs
 1. Setup a downtime slot with someone from I&R
-1. Make a new release of Ipsilon
+1. ~Make a new release of Ipsilon~
 1. Deploy the new Ipsilon release to staging
 1. Deploy the new Ipsilon release to prod
 1. Follow https://github.com/fedora-infra/bodhi/blob/develop/docs/developer/releases.rst#how-to-make-a-release
